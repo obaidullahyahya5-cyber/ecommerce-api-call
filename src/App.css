@@ -1,0 +1,21 @@
+.products{
+    margin-top: 40px;
+}
+.products img{
+  width: 250px;
+  height: 250px;
+}
+
+.links{
+  color: black;
+  text-decoration: none;
+ }
+
+ .link{
+    color: black;
+    text-decoration: none;
+ }
+ .logo{
+  font-size: x-large;
+  font-weight: bolder;
+ }
